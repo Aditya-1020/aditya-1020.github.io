@@ -28,6 +28,8 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://printserver.ink/blog/laser-printer-cracking-scene-invented-drm/", "title": "How laser printer cracking scene invented their own DRM - UoWPrint Blog" },
+	{ "url": "https://gauravjain.bearblog.dev/chips-and-packages/", "title": "The Rabbit Hole that is Chip Packaging – Gaurav's corner" },
 	{ "url": "https://aresluna.org/ui-style-guides/", "title": "UI style guide" },
 	{ "url": "https://www.things-workshop.com/", "title": "things-workshop" },
 	{ "url": "https://wayback-labs.sf.archive.org/", "title": "Wayback Machine Labs" },
